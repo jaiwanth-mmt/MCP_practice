@@ -1,0 +1,119 @@
+###########################################
+#   PYTHON
+###########################################
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyd
+*.pdb
+*.egg-info/
+build/
+dist/
+
+###########################################
+#   VIRTUAL ENVIRONMENTS
+###########################################
+venv/
+.venv/
+env/
+ENV/
+
+###########################################
+#   ENV / SECRETS
+###########################################
+.env
+.env.*
+*.env
+
+###########################################
+#   VECTOR STORES (FAISS / Chroma)
+###########################################
+# FAISS Indexes
+faiss_index/
+*.faiss
+*.hnsw
+
+# ChromaDB storage
+chroma/
+chroma_db/
+db/
+index/
+
+# Pinecone local backups
+pinecone_store/
+
+# Milvus / Weaviate caches
+milvus/
+weaviate/
+
+###########################################
+#   EMBEDDINGS / MODELS / CHECKPOINTS
+###########################################
+models/
+checkpoints/
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.pkl
+*.npz
+
+###########################################
+#   LANGCHAIN / LANGGRAPH OUTPUT ARTIFACTS
+###########################################
+logs/
+*.log
+tmp/
+outputs/
+
+# LangGraph intermediate state
+state/
+graph_state/
+cache/
+
+###########################################
+#   MCP (Model Context Protocol)
+###########################################
+.mcp/
+mcp_cache/
+mcp_data/
+mcp_state/
+mcp-tools/*/node_modules/
+mcp-tools/*/dist/
+
+###########################################
+#   JAVASCRIPT / TOOL CALLING
+###########################################
+node_modules/
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+###########################################
+#   JUPYTER / NOTEBOOKS
+###########################################
+.ipynb_checkpoints/
+*.ipynb
+
+###########################################
+#   DATA FILES (LARGE)
+###########################################
+data/
+datasets/
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+*.h5
+*.zip
+
+###########################################
+#   OS / EDITOR GARBAGE
+###########################################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
